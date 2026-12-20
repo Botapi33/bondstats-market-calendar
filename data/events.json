@@ -2,7 +2,7 @@
   "meta": {
     "name": "BondStats Market Calendar",
     "version": "2.0.0-final",
-    "generatedAt": "2026-12-19T21:15:26.118211Z",
+    "generatedAt": "2026-12-20T04:56:28.791594Z",
     "timezone": "UTC",
     "method": "Official-source ingestion + deterministic BondStats market-impact model",
     "coverage": [
@@ -402,7 +402,7 @@
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "healthy",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "eventsParsed": 94
     },
     {
@@ -410,7 +410,7 @@
       "name": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "degraded",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "warning": "'No time zone found with key US-Eastern'",
       "eventsParsed": 0,
       "fallback": "previous feed"
@@ -420,7 +420,7 @@
       "name": "U.S. Bureau of Economic Analysis",
       "url": "https://www.bea.gov/news/schedule",
       "status": "healthy",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "eventsParsed": 1
     },
     {
@@ -428,7 +428,7 @@
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "status": "degraded",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "warning": "'No time zone found with key Europe/Frankfurt'",
       "eventsParsed": 0,
       "fallback": "previous feed"
@@ -438,7 +438,7 @@
       "name": "Bank of England",
       "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
       "status": "healthy",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "eventsParsed": 16
     },
     {
@@ -446,7 +446,7 @@
       "name": "Bank of Japan",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
       "status": "healthy",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "eventsParsed": 26
     },
     {
@@ -454,7 +454,7 @@
       "name": "Swiss National Bank",
       "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
       "status": "healthy",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "eventsParsed": 16
     },
     {
@@ -462,7 +462,7 @@
       "name": "U.S. Treasury Auctions",
       "url": "https://www.treasurydirect.gov/xml/PendingAuctions.xml",
       "status": "degraded",
-      "lastChecked": "2026-12-19T21:15:26.118211Z",
+      "lastChecked": "2026-12-20T04:56:28.791594Z",
       "warning": "HTTP Error 404: The requested content does not exist.",
       "eventsParsed": 0,
       "fallback": "previous feed"
